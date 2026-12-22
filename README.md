@@ -29,3 +29,12 @@ This is version 0.1, an early build.
 - The "remove ads" and "restore purchase" options in this build are placeholders.
 - APK download only. The source code is not published.
 - Developed by Ahmed El Sayed
+
+## More apps
+
+Everything I build is on my GitHub profile: [github.com/ahmedmokireldinonline](https://github.com/ahmedmokireldinonline)
+
+- [Safqa](https://github.com/ahmedmokireldinonline/safqa) - CRM for real-estate brokers: properties, clients, offers and deals.
+- [Call Book](https://github.com/ahmedmokireldinonline/call-book) - Contacts app that reads the Truecaller name for a number and keeps your notes, tasks and reminders.
+- [Hisabaty](https://github.com/ahmedmokireldinonline/hisabaty) - Turns bank and InstaPay SMS into financial reports, plus ride earnings from the driver apps.
+- [ID Extractor](https://github.com/ahmedmokireldinonline/id-extractor-android) - Collects Facebook IDs from commenters, reactors and group members.

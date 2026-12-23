@@ -19,15 +19,17 @@ This is version 0.1, an early build.
 
 ## Install
 
-1. Open the [Releases](../../releases) page and download `MADAR-0.1.apk`.
-2. Open the downloaded file on the phone and allow installs from this app when Android asks, then tap **Install**.
-3. Launch MADAR and tap the screen to start.
+The APK is not published here. Request it on the website, and Ahmed sends the file after approval:
+
+https://ahmedmokireldinonline.github.io/work/madar/
+
+Once you have the file, open it on the phone and allow installs from this app when Android asks, then tap **Install**.
 
 ## Notes
 
 - This build shows **Google test ads, not real ones**. Nothing is charged and no real advertiser is involved.
 - The "remove ads" and "restore purchase" options in this build are placeholders.
-- APK download only. The source code is not published.
+- The APK is sent on request. The source code is not published.
 - Developed by Ahmed El Sayed
 
 ## More apps
